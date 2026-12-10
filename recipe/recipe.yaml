@@ -1,7 +1,7 @@
 context:
   name: fenics-dolfinx
-  version: "0.11.0"
-  build: 1
+  version: "0.12.0"
+  build: 0
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}.*
   ufl_version: "2026.1.*"
   # Python Stable ABI (SABI with nanobind requires 3.12)
@@ -19,7 +19,7 @@ recipe:
 
 source:
   url: https://github.com/fenics/dolfinx/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 4df167823d316da519c1b2f8d5d0afc20de1405de601dab51da67a405b25cc2f
+  sha256: bb06afced89b1bc8aac11a9c10ef3300edb250d6fafab94799d24f81d38711df
   patches:
     - remove-symlink.patch # windows can't handle symlinks
 
